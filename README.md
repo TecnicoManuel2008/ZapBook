@@ -1,7 +1,7 @@
 # Projecto simples: ZapBook
 
 ## Introdução
-Este e um simples projecto de cadastro de usuarios com **Cookies e authetificacao **
+Este e um simples projecto de cadastro de usuarios com **Cookies e authetificacao**
 ele serve simplesmente para melhorar a pratica do **flask: backend** e **HTML+CSS: frontend**
 e banco de dados com __SQLAlchemy: mysql__ 
 
