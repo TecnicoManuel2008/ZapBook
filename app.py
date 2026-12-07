@@ -103,8 +103,7 @@ def cadastrar():
 @app.route('/perfil', methods=['GET'])   
 @login_required
 def perfil():
-    hoje = get_tempo()
-    return render_template('perfil.html', time=hoje)
+    return render_template('perfil.html', time=get_tempo())
 
 @app.route('/sair', methods=['GET'])
 def logout():
